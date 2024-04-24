@@ -26,7 +26,6 @@ dist
 .wrangler
 
 # Environment
-.env
 .env*.local
 
 # dependencies
@@ -57,3 +56,4 @@ Thumbs.db
 # Temp
 result.mobileconfig
 /apps/ingest/src/windows.rs
+config.bat
